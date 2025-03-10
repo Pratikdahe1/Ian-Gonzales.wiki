@@ -12,7 +12,7 @@ Radiopharmaceuticals are playing a crucial role in oncology, cardiology, neurolo
 2028: $11.6B
 2030: $13.1B
 2032: $14.6B
-🔗 Access the Full Market Report Here: [Insert Link]
+🔗 Access the Full Market Report Here:  https://www.econmarketresearch.com/industry-report/radiopharmaceuticals-market/
 
 Key Market Drivers & Trends
 
@@ -22,7 +22,7 @@ Key Market Drivers & Trends
 🏥 Government Support & R&D Funding – Investments in nuclear medicine infrastructure & regulatory approvals.
 🌍 Increasing Availability of Medical Isotopes – Advancements in radioisotope production & supply chain stability.
 🤖 AI & Digital Innovations in Nuclear Medicine – Enhancing diagnostic accuracy and radiotherapy planning.
-📩 Request a Free Sample Report: [Insert Link]
+📩 Request a Free Sample Report:  https://www.econmarketresearch.com/request-sample/EMR00863
 
 Market Segmentation & Future Growth Prospects
 
