@@ -1,4 +1,4 @@
- 
+
 Market Overview
 
 The Pharma E-Commerce Market is projected to grow from USD 83.2 billion in 2023 to USD 246.5 billion by 2032, at a CAGR of 12.5% during the forecast period. The increasing adoption of digital healthcare services, rising demand for doorstep medicine delivery, and growing internet penetration are key drivers fueling the market's expansion.
